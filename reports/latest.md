@@ -1,6 +1,6 @@
 # 🚀 Weekly PageSpeed Report
 
-**Date:** Monday, 23 November 2026  
+**Date:** Monday, 30 November 2026  
 **Strategy:** mobile  
 **Sites tested:** 10
 
@@ -11,37 +11,37 @@
 | Page | Perf | A11y | Best Practices | SEO |
 |------|:----:|:----:|:--------------:|:---:|
 | **EU Store** | | | | |
-|   Homepage | 🟠 56 | 🟢 97 | 🟠 69 | 🟢 100 |
-|   All Products | 🔴 36 | 🟢 92 | 🟠 69 | 🟢 92 |
-|   Kids | 🔴 37 | 🟢 91 | 🟠 69 | 🟢 92 |
-|   Enamel Pro Serum | 🟠 55 | 🟠 81 | 🟠 69 | 🟢 100 |
-|   Sonic Pro | 🔴 47 | 🟠 81 | 🟠 50 | 🟢 92 |
+|   Homepage | 🔴 49 | 🟢 93 | 🟠 69 | 🟢 92 |
+|   All Products | 🔴 47 | 🟢 92 | 🟠 69 | 🟢 92 |
+|   Kids | 🔴 33 | 🟢 91 | 🟠 69 | 🟢 92 |
+|   Enamel Pro Serum | 🟠 60 | 🟠 78 | 🟠 69 | 🟢 100 |
+|   Sonic Pro | 🟠 61 | 🟠 81 | 🟠 50 | 🟢 92 |
 | **UK Store** | | | | |
-|   Homepage | 🟠 62 | 🟢 93 | 🟢 92 | 🟢 92 |
-|   All Products | 🟠 64 | 🟢 92 | 🟢 92 | 🟢 92 |
-|   Kids | 🟠 53 | 🟢 92 | 🟢 92 | 🟢 92 |
-|   Enamel Pro Serum | 🔴 43 | 🟠 84 | 🟢 92 | 🟢 100 |
-|   Sonic Pro | 🔴 34 | 🟠 89 | 🟠 50 | 🟢 92 |
+|   Homepage | 🔴 47 | 🟢 93 | 🟢 92 | 🟢 92 |
+|   All Products | 🟠 60 | 🟠 89 | 🟢 92 | 🟢 92 |
+|   Kids | 🔴 44 | 🟠 89 | 🟢 92 | 🟢 92 |
+|   Enamel Pro Serum | 🟠 65 | 🟠 81 | 🟢 92 | 🟢 100 |
+|   Sonic Pro | 🟠 53 | 🟠 86 | 🟠 50 | 🟢 92 |
 
 ## EU Store – Core Web Vitals
 
 | Page | FCP | LCP | TBT | CLS | Speed Index | TTI |
 |------|-----|-----|-----|-----|-------------|-----|
-| Homepage | 1.4s | 5.2s | 447ms | 0.130 | 9.2s | 21.7s |
-| All Products | 1.5s | 20.2s | 1.6s | 0.105 | 11.7s | 21.7s |
-| Kids | 1.4s | 22.7s | 552ms | 0.284 | 9.5s | 23.2s |
-| Enamel Pro Serum | 1.4s | 5.1s | 235ms | 0.313 | 6.6s | 19.7s |
-| Sonic Pro | 4.5s | 18.5s | 380ms | 0.059 | 15.4s | 30.8s |
+| Homepage | 1.4s | 21.3s | 651ms | 0.062 | 10.0s | 22.2s |
+| All Products | 1.4s | 20.2s | 674ms | 0.081 | 10.0s | 21.0s |
+| Kids | 1.4s | 22.3s | 772ms | 0.266 | 11.6s | 23.0s |
+| Enamel Pro Serum | 1.4s | 7.4s | 239ms | 0.138 | 6.6s | 19.7s |
+| Sonic Pro | 1.2s | 5.4s | 350ms | 0.079 | 12.3s | 30.7s |
 
 ## UK Store – Core Web Vitals
 
 | Page | FCP | LCP | TBT | CLS | Speed Index | TTI |
 |------|-----|-----|-----|-----|-------------|-----|
-| Homepage | 1.4s | 5.3s | 371ms | 0.069 | 9.7s | 21.3s |
-| All Products | 1.4s | 5.3s | 282ms | 0.104 | 8.4s | 19.4s |
-| Kids | 2.4s | 14.9s | 184ms | 0.161 | 10.2s | 20.6s |
-| Enamel Pro Serum | 1.4s | 6.1s | 390ms | 0.315 | 10.5s | 22.5s |
-| Sonic Pro | 4.6s | 16.3s | 875ms | 0.095 | 13.6s | 26.5s |
+| Homepage | 1.4s | 5.8s | 983ms | 0.043 | 10.8s | 21.4s |
+| All Products | 1.4s | 5.6s | 417ms | 0.043 | 9.5s | 18.6s |
+| Kids | 1.4s | 6.8s | 534ms | 0.212 | 9.8s | 21.1s |
+| Enamel Pro Serum | 1.4s | 7.6s | 133ms | 0.058 | 10.0s | 21.2s |
+| Sonic Pro | 1.2s | 5.3s | 738ms | 0.043 | 10.3s | 25.4s |
 
 ---
 
@@ -50,30 +50,30 @@
 ## Homepage
 
 **URL:** https://eu.spotlightoralcare.com/  
-**Tested:** 11/23/2026, 7:33:45 PM
+**Tested:** 11/30/2026, 8:34:42 PM
 
 | Category | Score |
 |----------|:-----:|
-| Performance | 🟠 56 |
-| Accessibility | 🟢 97 |
+| Performance | 🔴 49 |
+| Accessibility | 🟢 93 |
 | Best Practices | 🟠 69 |
-| SEO | 🟢 100 |
+| SEO | 🟢 92 |
 
 ### Top Opportunities
 
 | Opportunity | Est. Savings |
 |-------------|-------------:|
-| Reduce unused CSS | 300ms |
-| Minify JavaScript | 110ms |
+| Reduce unused JavaScript | 3.0s |
+| Reduce unused CSS | 320ms |
 
 ## All Products
 
 **URL:** https://eu.spotlightoralcare.com/collections/all-products  
-**Tested:** 11/23/2026, 7:34:25 PM
+**Tested:** 11/30/2026, 8:35:24 PM
 
 | Category | Score |
 |----------|:-----:|
-| Performance | 🔴 36 |
+| Performance | 🔴 47 |
 | Accessibility | 🟢 92 |
 | Best Practices | 🟠 69 |
 | SEO | 🟢 92 |
@@ -82,17 +82,17 @@
 
 | Opportunity | Est. Savings |
 |-------------|-------------:|
-| Reduce unused JavaScript | 2.3s |
-| Reduce unused CSS | 200ms |
+| Reduce unused JavaScript | 2.7s |
+| Reduce unused CSS | 320ms |
 
 ## Kids
 
 **URL:** https://eu.spotlightoralcare.com/collections/kids  
-**Tested:** 11/23/2026, 7:35:18 PM
+**Tested:** 11/30/2026, 8:36:05 PM
 
 | Category | Score |
 |----------|:-----:|
-| Performance | 🔴 37 |
+| Performance | 🔴 33 |
 | Accessibility | 🟢 91 |
 | Best Practices | 🟠 69 |
 | SEO | 🟢 92 |
@@ -101,19 +101,18 @@
 
 | Opportunity | Est. Savings |
 |-------------|-------------:|
-| Reduce unused JavaScript | 2.4s |
-| Reduce unused CSS | 280ms |
-| Minify JavaScript | 170ms |
+| Reduce unused JavaScript | 2.5s |
+| Reduce unused CSS | 150ms |
 
 ## Enamel Pro Serum
 
 **URL:** https://eu.spotlightoralcare.com/products/enamel-protect-pro-serum  
-**Tested:** 11/23/2026, 7:35:53 PM
+**Tested:** 11/30/2026, 8:36:50 PM
 
 | Category | Score |
 |----------|:-----:|
-| Performance | 🟠 55 |
-| Accessibility | 🟠 81 |
+| Performance | 🟠 60 |
+| Accessibility | 🟠 78 |
 | Best Practices | 🟠 69 |
 | SEO | 🟢 100 |
 
@@ -126,11 +125,11 @@
 ## Sonic Pro
 
 **URL:** https://eu.spotlightoralcare.com/pages/sonic-pro  
-**Tested:** 11/23/2026, 7:36:18 PM
+**Tested:** 11/30/2026, 8:37:21 PM
 
 | Category | Score |
 |----------|:-----:|
-| Performance | 🔴 47 |
+| Performance | 🟠 61 |
 | Accessibility | 🟠 81 |
 | Best Practices | 🟠 50 |
 | SEO | 🟢 92 |
@@ -139,8 +138,7 @@
 
 | Opportunity | Est. Savings |
 |-------------|-------------:|
-| Reduce unused JavaScript | 4.8s |
-| Reduce unused CSS | 600ms |
+| Reduce unused CSS | 300ms |
 
 ---
 
@@ -149,11 +147,11 @@
 ## Homepage
 
 **URL:** https://uk.spotlightoralcare.com/  
-**Tested:** 11/23/2026, 7:36:52 PM
+**Tested:** 11/30/2026, 8:37:59 PM
 
 | Category | Score |
 |----------|:-----:|
-| Performance | 🟠 62 |
+| Performance | 🔴 47 |
 | Accessibility | 🟢 93 |
 | Best Practices | 🟢 92 |
 | SEO | 🟢 92 |
@@ -163,18 +161,17 @@
 | Opportunity | Est. Savings |
 |-------------|-------------:|
 | Reduce unused CSS | 300ms |
-| Initial server response time was short | 252ms |
 | Minify CSS | 150ms |
 
 ## All Products
 
 **URL:** https://uk.spotlightoralcare.com/collections/all-products  
-**Tested:** 11/23/2026, 7:37:37 PM
+**Tested:** 11/30/2026, 8:38:48 PM
 
 | Category | Score |
 |----------|:-----:|
-| Performance | 🟠 64 |
-| Accessibility | 🟢 92 |
+| Performance | 🟠 60 |
+| Accessibility | 🟠 89 |
 | Best Practices | 🟢 92 |
 | SEO | 🟢 92 |
 
@@ -182,17 +179,18 @@
 
 | Opportunity | Est. Savings |
 |-------------|-------------:|
-| Reduce unused CSS | 150ms |
+| Reduce unused CSS | 300ms |
+| Minify CSS | 150ms |
 
 ## Kids
 
 **URL:** https://uk.spotlightoralcare.com/collections/kids  
-**Tested:** 11/23/2026, 7:38:07 PM
+**Tested:** 11/30/2026, 8:39:24 PM
 
 | Category | Score |
 |----------|:-----:|
-| Performance | 🟠 53 |
-| Accessibility | 🟢 92 |
+| Performance | 🔴 44 |
+| Accessibility | 🟠 89 |
 | Best Practices | 🟢 92 |
 | SEO | 🟢 92 |
 
@@ -200,20 +198,17 @@
 
 | Opportunity | Est. Savings |
 |-------------|-------------:|
-| Reduce unused JavaScript | 1.3s |
-| Reduce unused CSS | 420ms |
-| Minify JavaScript | 150ms |
-| Minify CSS | 120ms |
+| Reduce unused CSS | 300ms |
 
 ## Enamel Pro Serum
 
 **URL:** https://uk.spotlightoralcare.com/products/enamel-protect-pro-serum  
-**Tested:** 11/23/2026, 7:38:35 PM
+**Tested:** 11/30/2026, 8:40:05 PM
 
 | Category | Score |
 |----------|:-----:|
-| Performance | 🔴 43 |
-| Accessibility | 🟠 84 |
+| Performance | 🟠 65 |
+| Accessibility | 🟠 81 |
 | Best Practices | 🟢 92 |
 | SEO | 🟢 100 |
 
@@ -221,20 +216,17 @@
 
 | Opportunity | Est. Savings |
 |-------------|-------------:|
-| Reduce unused CSS | 300ms |
-| Initial server response time was short | 300ms |
-| Minify JavaScript | 150ms |
-| Minify CSS | 150ms |
+| Reduce unused CSS | 150ms |
 
 ## Sonic Pro
 
 **URL:** https://uk.spotlightoralcare.com/pages/sonic-pro  
-**Tested:** 11/23/2026, 7:39:18 PM
+**Tested:** 11/30/2026, 8:40:33 PM
 
 | Category | Score |
 |----------|:-----:|
-| Performance | 🔴 34 |
-| Accessibility | 🟠 89 |
+| Performance | 🟠 53 |
+| Accessibility | 🟠 86 |
 | Best Practices | 🟠 50 |
 | SEO | 🟢 92 |
 
@@ -242,26 +234,26 @@
 
 | Opportunity | Est. Savings |
 |-------------|-------------:|
-| Reduce unused JavaScript | 4.4s |
 | Reduce unused CSS | 450ms |
+| Minify CSS | 150ms |
 
 ---
 
 ## Analysis Summary
 
-**Average performance score:** 🔴 49/100
+**Average performance score:** 🟠 52/100
 
-**Best performer:** UK – All Products (64)
+**Best performer:** UK – Enamel Pro Serum (65)
 
-**Worst performer:** UK – Sonic Pro (34)
+**Worst performer:** EU – Kids (33)
 
 ### 🔴 Pages needing attention (score < 50)
 
-- **EU – All Products** — Performance: 36
-- **EU – Kids** — Performance: 37
-- **EU – Sonic Pro** — Performance: 47
-- **UK – Enamel Pro Serum** — Performance: 43
-- **UK – Sonic Pro** — Performance: 34
+- **EU – Homepage** — Performance: 49
+- **EU – All Products** — Performance: 47
+- **EU – Kids** — Performance: 33
+- **UK – Homepage** — Performance: 47
+- **UK – Kids** — Performance: 44
 
 ### SEO Checks – All Pages
 
@@ -282,11 +274,9 @@
 
 | Opportunity | Affects | Total Est. Savings |
 |-------------|:-------:|-------------------:|
-| Reduce unused CSS | 10/10 pages | 3.1s |
-| Reduce unused JavaScript | 5/10 pages | 15.2s |
-| Minify JavaScript | 4/10 pages | 580ms |
-| Minify CSS | 3/10 pages | 420ms |
-| Initial server response time was short | 2/10 pages | 552ms |
+| Reduce unused CSS | 10/10 pages | 2.7s |
+| Reduce unused JavaScript | 3/10 pages | 8.3s |
+| Minify CSS | 3/10 pages | 450ms |
 
 ---
 
